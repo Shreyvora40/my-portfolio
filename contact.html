@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Shrey Vora</title>
+  <meta name="description" content="Get in touch with Shrey Vora for web or mobile software engineering roles, internships, and collaborations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="Shrey Vora Home">
+        <span class="brand-mark" aria-hidden="true">SV</span>
+        <span>SHREY VORA</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="work.html">Work</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+
+      <a class="header-cta" href="contact.html">Let's Talk ↗</a>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-nav" class="nav-mobile" aria-hidden="true">
+    <nav class="nav-mobile-links" aria-label="Mobile navigation">
+      <a href="index.html">Home <span>01</span></a>
+      <a href="work.html">Work <span>02</span></a>
+      <a href="about.html">About <span>03</span></a>
+      <a href="contact.html">Contact <span>04</span></a>
+    </nav>
+    <div class="font-mono text-muted">
+      <p>shreyvora40@gmail.com</p>
+      <p>github.com/Shreyvora40</p>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="reveal" style="margin-bottom: 3rem;">
+          <span class="issue-tag">Dispatch // Contact</span>
+          <h1 class="section-title" style="margin-top: 0.75rem; margin-bottom: 1rem;">
+            Start a <span class="italic-accent">Conversation</span>
+          </h1>
+          <p class="text-muted" style="max-width: 58ch;">
+            Seeking software engineering roles in web or mobile app development. Feel free to reach out via email, phone, or social links.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Channels -->
+          <div class="contact-card reveal">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+              <span class="font-mono text-red">Direct Channels</span>
+              <span class="hanko-stamp">Available</span>
+            </div>
+
+            <a class="contact-link-row" href="mailto:shreyvora40@gmail.com">
+              <div>
+                <span class="font-mono text-muted" style="display: block; font-size: 0.7rem;">Email</span>
+                <strong>shreyvora40@gmail.com</strong>
+              </div>
+              <span>↗</span>
+            </a>
+
+            <a class="contact-link-row" href="tel:+919725223912">
+              <div>
+                <span class="font-mono text-muted" style="display: block; font-size: 0.7rem;">Phone</span>
+                <strong>+91 97252 23912</strong>
+              </div>
+              <span>↗</span>
+            </a>
+
+            <a class="contact-link-row" href="https://github.com/Shreyvora40" target="_blank" rel="noopener noreferrer">
+              <div>
+                <span class="font-mono text-muted" style="display: block; font-size: 0.7rem;">GitHub</span>
+                <strong>github.com/Shreyvora40</strong>
+              </div>
+              <span>↗</span>
+            </a>
+
+            <a class="contact-link-row" href="https://linkedin.com/shrey-vora" target="_blank" rel="noopener noreferrer" style="border-bottom: none;">
+              <div>
+                <span class="font-mono text-muted" style="display: block; font-size: 0.7rem;">LinkedIn</span>
+                <strong>linkedin.com/shrey-vora</strong>
+              </div>
+              <span>↗</span>
+            </a>
+
+            <div style="margin-top: 1.75rem;">
+              <button id="copy-email-btn" class="btn btn-secondary" type="button" style="width: 100%; justify-content: center;">
+                Copy Email Address
+              </button>
+            </div>
+          </div>
+
+          <!-- Static-Friendly Message Form -->
+          <div class="contact-card reveal">
+            <span class="font-mono text-red" style="display: block; margin-bottom: 1.25rem;">Send a Message</span>
+
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="c-name">Your Name</label>
+                <input id="c-name" class="form-control" type="text" name="name" required placeholder="Jane Doe" />
+              </div>
+
+              <div class="form-group">
+                <label for="c-email">Your Email</label>
+                <input id="c-email" class="form-control" type="email" name="email" required placeholder="jane@example.com" />
+              </div>
+
+              <div class="form-group">
+                <label for="c-subject">Subject</label>
+                <input id="c-subject" class="form-control" type="text" name="subject" placeholder="Software Engineering Opportunity" />
+              </div>
+
+              <div class="form-group">
+                <label for="c-message">Message</label>
+                <textarea id="c-message" class="form-control" name="message" rows="4" required placeholder="Tell me about your team or project..."></textarea>
+              </div>
+
+              <button class="btn btn-primary" type="submit" style="width: 100%; justify-content: center;">
+                Compose Email →
+              </button>
+            </form>
+
+            <p class="font-mono text-muted" style="margin-top: 1rem; font-size: 0.7rem; text-transform: none;">
+              Note: As a pure static site on Cloudflare Pages, submitting opens your default email client. [Placeholder: Connect Formspree, Web3Forms, or a Cloudflare Worker if you want direct form submissions.]
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <span class="issue-tag" style="color: rgba(245, 240, 232, 0.7); margin-bottom: 0.75rem;">Open to Software Engineering Roles</span>
+          <h2 class="footer-headline">
+            Let's build something <span class="font-serif text-red">memorable.</span>
+          </h2>
+        </div>
+        <a class="btn btn-primary" href="work.html">Explore Work →</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Shrey Vora. Static site built with HTML, CSS &amp; Vanilla JS.</p>
+        <div class="footer-links">
+          <a href="https://github.com/Shreyvora40" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://linkedin.com/shrey-vora" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:shreyvora40@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
